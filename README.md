@@ -4,7 +4,7 @@
 
 [![.NET](https://img.shields.io/badge/.NET-8-blueviolet)](https://dotnet.microsoft.com/)
 [![Platform](https://img.shields.io/badge/platform-Windows-blue)](https://github.com/vantaflow/DBTeam/releases)
-[![Release](https://img.shields.io/github/v/release/khalilbenaz/DBTeam?include_prereleases&label=release)](https://github.com/vantaflow/DBTeam/releases)
+[![Release](https://img.shields.io/github/v/release/vantaflow/DBTeam?include_prereleases&label=release)](https://github.com/vantaflow/DBTeam/releases)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![CI](https://github.com/vantaflow/DBTeam/actions/workflows/ci.yml/badge.svg)](https://github.com/vantaflow/DBTeam/actions/workflows/ci.yml)
 [![CodeQL](https://github.com/vantaflow/DBTeam/actions/workflows/codeql.yml/badge.svg)](https://github.com/vantaflow/DBTeam/actions/workflows/codeql.yml)

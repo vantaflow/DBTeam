@@ -23,7 +23,7 @@ description: Modular, bilingual, themeable SQL Server IDE for Windows. Connectio
   <div class="hero-badges">
     <img src="https://img.shields.io/badge/.NET-8-blueviolet" alt=".NET 8">
     <img src="https://img.shields.io/badge/platform-Windows-blue" alt="Windows">
-    <img src="https://img.shields.io/github/v/release/khalilbenaz/DBTeam?label=release" alt="Release">
+    <img src="https://img.shields.io/github/v/release/vantaflow/DBTeam?label=release" alt="Release">
     <img src="https://img.shields.io/badge/license-MIT-green" alt="MIT License">
     <img src="https://github.com/vantaflow/DBTeam/actions/workflows/ci.yml/badge.svg" alt="CI">
     <img src="https://github.com/vantaflow/DBTeam/actions/workflows/codeql.yml/badge.svg" alt="CodeQL">

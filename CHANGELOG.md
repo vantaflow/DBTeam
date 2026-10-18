@@ -58,7 +58,7 @@ All notable changes to DB TEAM are documented here. Format: [Keep a Changelog](h
 
 ### Fixed
 - PackIcon `PulseOutline` → `Pulse` (the former is not a valid `PackIconKind`; it crashed the app at startup when the user opened it after a clean install).
-- `Author` line added to About dialog — `Vanta Flow`.
+- `Author` line added to About dialog — `vantaflow`.
 
 ### i18n
 - All hardcoded English strings in Welcome tab, History panel, Monitoring module, Debugger context menu/tooltips and the Tools menu items (Monitoring, Git, Query Builder, Import CSV) are now bound with `DynamicResource`.

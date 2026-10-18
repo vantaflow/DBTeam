@@ -9,7 +9,7 @@
 #ifndef AppVersion
   #define AppVersion "1.2.0"
 #endif
-#define AppPublisher "Vanta Flow"
+#define AppPublisher "vantaflow"
 #define AppURL "https://github.com/vantaflow/DBTeam"
 #define AppExeName "DBTeam.App.exe"
 #ifndef SourceDir
